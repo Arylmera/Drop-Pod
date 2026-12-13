@@ -70,4 +70,5 @@ A pod is never edited after landing.
 - [2026-10-16-opencode-probe-v2](2026-10-16-opencode-probe-v2/) — second read-only OpenCode 2.x probe: pending permissions, pid-to-session mapping, server auth source
 - [2026-11-22-opencode-context-mode](2026-11-22-opencode-context-mode/) — install Context Mode in OpenCode (sandboxed tool output for uncached models), with the Geneseed guard gap
 - [2026-12-13-harness-engineering-talk](2026-12-13-harness-engineering-talk/) — intro talk on harness engineering for devs and testers, Geneseed as example (two HTML deck variants)
+- [2026-12-13-harness-engineering-talk-v2](2026-12-13-harness-engineering-talk-v2/) — same talk plus an install slide (clone the internal mirror, then the starter one-liner); supersedes the first pod
 <!-- /pods:index -->
